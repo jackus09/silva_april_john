@@ -1,0 +1,620 @@
+ @media screen and (max-width: 1920px) { /* 🖥️ Large Desktop / Wide Screen */
+    .header {
+
+        ul{
+            background-color: rgba(255, 255, 255, 0);
+        }
+
+        ul li a{
+            color: black;
+            font-size: 35px;
+        }
+
+        #logo {
+            font-size: 35px;
+            margin-left: 20px;
+        }
+    }
+
+    .profile-picture {
+        grid-column: 1/5;
+
+        img{
+            width: 70%;
+        }
+    }
+
+    .introduction {
+grid-column: 5/11;
+padding-top: 5rem;
+display: grid;
+place-content: center;
+
+}
+}
+
+@media screen and (max-width: 1440px) { /* 🖥️ Desktop */
+            .header {
+
+                ul{
+                    background-color: rgba(255, 255, 255, 0);
+                }
+
+                ul li a{
+                    color: black;
+                    font-size: 35px;
+                }
+
+                #logo {
+                    font-size: 35px;
+                    margin-left: 20px;
+                }
+            }
+
+            .profile-picture {
+                grid-column: 1/5;
+
+                img{
+                    width: 70%;
+                }
+            }
+
+            .introduction {
+    grid-column: 5/11;
+    padding-top: 5rem;
+    display: grid;
+    place-content: center;
+
+}
+}
+
+@media screen and (max-width: 1280px) { /* 🖥️ Standard Laptop */
+            .header {
+
+                ul{
+                    background-color: rgba(255, 255, 255, 0);
+                }
+
+                ul li a{
+                    color: black;
+                    font-size: 33px;
+                }
+
+                #logo {
+                    font-size: 33px;
+                }
+            }
+
+            .profile-picture {
+                grid-column: 1/5;
+
+                img{
+                    width: 70%;
+                }
+            }
+
+            .introduction {
+    grid-column: 5/11;
+    padding-top: 5rem;
+    display: grid;
+    place-content: center;
+}
+}
+
+@media screen and (max-width: 1071px) { /* 💻 Small Laptop / Large Tablet */
+            .header {
+
+                ul{
+                    background-color: rgba(255, 255, 255, 0);
+                }
+
+                ul li a{
+                    color: black;
+                    font-size: 29px;
+                }
+
+                #logo {
+                    font-size: 29px;
+                }
+            }
+
+            .profile-picture {
+                grid-column: 1/5;
+
+                img{
+                    width: 70%;
+                }
+            }
+
+            .introduction {
+    grid-column: 5/11;
+    padding-top: 5rem;
+    display: grid;
+    place-content: center;
+
+}
+}
+
+@media screen and (max-width: 1024px) { /* 💻 Small Laptop / Large Tablet */
+            .header {
+                background-color: rgb(224, 112, 20);
+
+                ul{
+                    background-color: rgba(255, 255, 255, 0);
+                }
+
+                ul li a{
+                    color: black;
+                    font-size: 29px;
+                }
+
+                #logo {
+                    font-size: 29px;
+                }
+            }
+
+            .profile-picture {
+                grid-column: 1/5;
+
+                img{
+                    width: 70%;
+                }
+            }
+
+            .introduction {
+    grid-column: 5/11;
+    padding-top: 5rem;
+    display: grid;
+    place-content: center;
+
+}
+}
+
+@media screen and (max-width: 1009px) { 
+            .header {
+                background-color: rgb(224, 112, 20);
+
+                ul{
+                    background-color: rgba(255, 255, 255, 0);
+                }
+
+                ul li a{
+                    color: black;
+                    font-size: 25px;
+                }
+
+                #logo {
+                    font-size: 25px;
+                }
+            }
+
+            .profile-picture {
+                grid-column: 1/5;
+
+                img{
+                    width: 70%;
+                }
+            }
+
+            .introduction {
+    grid-column: 5/11;
+    padding-top: 5rem;
+    display: grid;
+    place-content: center;
+
+}
+}
+
+@media screen and (max-width: 947px) { 
+            .header {
+                background-color: rgb(224, 112, 20);
+
+                ul{
+                    background-color: rgba(255, 255, 255, 0);
+                }
+                li {  
+                   padding-inline: 25px;
+                }
+
+                ul li a{
+                    color: black;
+                    font-size: 23px;
+                }
+                img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 20px;
+    margin-left: 50px;
+    padding: 0;
+}
+
+                #logo {
+                    font-size: 23px;
+                }
+            }
+
+            .profile-picture {
+                grid-column: 1/5;
+
+                img{
+                    width: 70%;
+                }
+            }
+
+            .introduction {
+    grid-column: 5/11;
+    padding-top: 5rem;
+    display: grid;
+    place-content: center;
+
+}
+}
+
+/* @media screen and (max-width: 1071px) {
+            .header {
+
+                ul{
+                    background-color: rgba(255, 255, 255, 0);
+                }
+
+                ul li a{
+                    color: black;
+                    font-size: 30px;
+                }
+
+                #logo {
+                    font-size: 30px;
+                }
+            }
+
+            .profile-picture {
+                grid-column: 1/5;
+
+                img{
+                    width: 70%;
+                }
+            }
+
+            .introduction {
+    grid-column: 5/11;
+    display: grid;
+    place-content: center;
+}
+
+        } */
+
+/* @media screen and (max-width: 1025px) {
+            .header {
+
+                ul{
+                    background-color: rgba(255, 255, 255, 0);
+                }
+
+                ul li a{
+                    color: black;
+                    font-size: 29px;
+                }
+
+                #logo {
+                    font-size: 29px;
+                }
+            }
+
+            .profile-picture {
+                grid-column: 1/5;
+
+                img{
+                    width: 70%;
+                }
+            }
+
+            .introduction {
+    grid-column: 5/11;
+    display: grid;
+    place-content: center;
+}
+} */
+      
+/* @media screen and (max-width: 1009px) {
+            .header {
+                background-color: rgb(46, 160, 46);
+                text-align: center;
+
+                ul li a {
+                    font-size: 1.5rem;
+                }
+
+                #logo {
+                    font-size: 1.5rem;
+                }
+
+             img {
+    width: 60px;
+}
+            }
+
+            .profile-picture {
+                grid-column: 1/11;
+                padding-top: 50px;
+
+                img {
+                    width: 30%;
+                }
+            }
+
+            .introduction {
+    grid-column: 3/9;
+    padding-inline: 20px;
+    place-content: center;
+    text-align: center;
+}
+        } */
+
+/* @media screen and (max-width: 1000px) {
+            .header {
+                background-color: rgb(231, 210, 193);
+                text-align: center;
+
+                ul li a {
+                    font-size: 1.5rem;
+                }
+
+                #logo {
+                    font-size: 1.5rem;
+                }
+
+             img {
+    width: 60px;
+}
+            }
+
+            .profile-picture {
+                grid-column: 1/11;
+                padding-top: 50px;
+
+                img {
+                    width: 30%;
+                }
+            }
+
+            .introduction {
+    grid-column: 3/9;
+    padding-inline: 20px;
+    place-content: center;
+    text-align: center;
+}
+        } */
+
+/* @media screen and (max-width: 900px) {
+            .header {
+
+                ul{
+                    background-color: rgba(255, 255, 255, 0);
+                }
+
+                ul li a{
+                    color: black;
+                    font-size: 1.5rem;
+                }
+
+                #logo {
+                    font-size: 1.5rem;
+                    margin-left: 20px;
+                }
+            }
+
+            .profile-picture {
+                grid-column: 1/11;
+
+                img{
+                    width: 30%;
+                }
+            }
+
+            .introduction {
+                grid-column: 1/11;
+                padding-top: 2rem;
+            }
+        } */
+
+/* @media screen and (max-width: 800px) {
+            .header {
+                ul {
+                    display: none;
+                }
+
+                #logo {
+                    font-size: 30px;
+                    margin-left: 20px;
+                }
+
+                #menu {
+                    float: right;
+                }
+            }
+
+            .profile-picture {
+                grid-column: 1/11;
+                padding-top: 10px;
+
+                img {
+                    width: 30%;
+                }
+            }
+
+            .introduction {
+                grid-column: 1/11;
+                padding-top: 1rem;
+            }
+        } */
+
+@media screen and (max-width: 768px) { /* 📲 Tablet (portrait & small landscape) */
+            .header {
+                background-color: rgb(230, 174, 129);
+
+                ul {
+                    background-color: rgba(255, 255, 255, 0);
+                    display: none;
+                    text-align: center;
+                }
+
+                #menu {
+                    display: block;
+                    float: right;
+                }
+
+                img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 20px;
+    margin-left: 45px;
+    padding: 0;
+}
+
+                #logo {
+                    margin-top: -13px;
+                    font-size: 30px;
+                    margin-left: 15px;
+                }
+            }
+
+            .profile-picture {
+                grid-column: 1/11;
+
+                img {
+                    width: 24%;
+                }
+            }
+
+            .introduction {
+                grid-column: 1/11;
+                text-align: center;
+        }
+    }
+
+        @media screen and (max-width: 480px) { /* 📱 Mobile (portrait) */
+            .header {
+                background-color: rgb(156, 221, 218);
+                text-align: center;
+                
+                ul {
+                    background-color: rgba(255, 255, 255, 0);
+                    display: none;
+                }
+
+                #logo {
+                    font-size: 30px;
+                    margin-left: 20px;
+                }
+
+                #menu {
+                    float: right;
+                    padding-left: 50px;
+                }
+            }
+
+            .profile-picture {
+                grid-column: 1/11;
+
+                img {
+                    width: 19%;
+                }
+            }
+
+            .introduction {
+                grid-column: 1/11;
+                text-align: center;
+            }
+        }
+
+        /* @media screen and (max-width: 500px) {
+            .header {
+                ul {
+                    display: none;
+                }
+
+                #logo {
+                    font-size: 30px;
+                    margin-left: 20px;
+                }
+
+                #menu {
+                    float: right;
+                }
+            }
+
+            .profile-picture {
+                grid-column: 1/11;
+            }
+
+            .introduction {
+                grid-column: 1/11;
+                padding-top: 2rem;
+            }
+            } */
+        
+
+        /* @media screen and (max-width: 400px) {
+            .header {
+                ul {
+                    display: none;
+                }
+
+                #logo {
+                    font-size: 30px;
+                    margin-left: 20px;
+                }
+
+                #menu {
+                    float: right;
+                }
+            }
+
+            .profile-picture {
+                grid-column: 1/11;
+                padding-top: 50px;
+            }
+
+            .introduction {
+                grid-column: 1/11;
+            }
+        }  */
+
+        /* @media screen and (max-width: 400px) {
+
+            .header {
+                background-color: rgb(225, 195, 0);
+                ul {
+                    display: none;
+                }
+
+                #menu {
+                    display: block;
+                    float: right;
+                }
+
+                #logo {
+                    margin-top: -10px;
+                    font-size: 30px;
+                    margin-left: 1px;
+                }
+            }
+
+            .profile-picture {
+                grid-column: 1/11;
+
+                img{
+                    width: 60.1%;
+                    border-radius: 120px;
+                }
+            }
+
+            .introduction {
+                grid-column: 1/11;
+                padding-inline: 20px;
+            }
+        } */

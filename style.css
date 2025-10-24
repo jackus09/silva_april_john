@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.grid-container>div {
+    font-size: 30px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+}
+
+.menu-bar {
+    display: none !important;
+}
+
+.header {
+    grid-column: 1/11;
+    padding: 20px;
+    background-color: #464040;
+    display: flex;
+    align-items: center; 
+
+    ul {
+    margin-left: auto;
+    margin-right: 50px;
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    align-items: center;
+    float: right;
+}
+
+li {  
+    padding-inline: 40px;
+}
+
+a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 2.5rem;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    align-items: center;
+}
+
+img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 20px;
+    margin-left: 90px;
+    padding: 0;
+}
+
+#logo {
+    font-size: 40px;
+    line-height: 1;
+    text-decoration: none;
+    color: #000000;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    margin-right: 40px;
+}
+
+#menu {
+    display: none;
+}
+
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    background-image: url(background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.profile-picture {
+    grid-column: 1/5;
+    text-align: center;
+    padding: 8rem 0px 0px 0px;
+
+    img {
+    border-radius: 50%;
+    width: 65%;
+    height: auto;
+}
+
+}
+
+.introduction {
+    grid-column: 5/11;
+    display: grid;
+    place-content: center;
+
+ul {
+    display: flex;
+    list-style: none;
+    flex-direction: column;
+}    
+
+li:nth-child(1) {
+                font-family: 'Hind Siliguri', sans-serif;
+                color: #EAEAEA;
+                font-size: 2rem;
+            }
+
+            li:nth-child(2) {
+                font-family: 'Hind Siliguri', sans-serif;
+                color: #EAEAEA;
+                font-size: 2rem;
+            }
+
+            li:nth-child(3) {
+                font-family: 'Hind Siliguri', sans-serif;
+                color: #EAEAEA;
+                font-size: 2rem;
+            }
+
+            li:nth-child(4) {
+                font-family: 'Hind Siliguri', sans-serif;
+                color: #EAEAEA;
+                font-size: 2rem;
+            }
+
+            li:nth-child(9) {
+                font-family: 'Hind Siliguri', sans-serif;
+                color: #EAEAEA;
+                font-size: 2rem;
+            }
+
+}
+
+.footer {
+            grid-column: 1/11;
+            height: 20vh;
+        }
+
+
