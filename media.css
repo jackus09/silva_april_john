@@ -1,258 +1,421 @@
- @media screen and (max-width: 1920px) { /* 🖥️ Large Desktop / Wide Screen */
-    .header {
+ @media screen and (max-width: 1920px) {
 
-        ul{
-            background-color: rgba(255, 255, 255, 0);
+     /* 🖥️ Large Desktop / Wide Screen */
+     .header {
+
+         ul {
+             background-color: rgba(255, 255, 255, 0);
+         }
+
+         ul li a {
+             color: black;
+             font-size: 35px;
+         }
+
+         #logo {
+             font-size: 35px;
+             margin-left: 20px;
+         }
+     }
+
+     .profile-picture {
+         grid-column: 1/5;
+
+         img {
+             width: 70%;
+         }
+     }
+
+     .introduction {
+         grid-column: 5/11;
+         padding-top: 5rem;
+         display: grid;
+         place-content: center;
+
+     }
+ }
+
+ @media screen and (max-width: 1440px) {
+
+     /* 🖥️ Desktop */
+     .header {
+
+         ul {
+             background-color: rgba(255, 255, 255, 0);
+         }
+
+         ul li a {
+             color: black;
+             font-size: 35px;
+         }
+
+         #logo {
+             font-size: 35px;
+             margin-left: 20px;
+         }
+     }
+
+     .profile-picture {
+         grid-column: 1/5;
+
+         img {
+             width: 70%;
+         }
+     }
+
+     .introduction {
+         grid-column: 5/11;
+         padding-top: 5rem;
+         display: grid;
+         place-content: center;
+
+     }
+ }
+
+ @media screen and (max-width: 1280px) {
+
+     /* 🖥️ Standard Laptop */
+     .header {
+
+         ul {
+             background-color: rgba(255, 255, 255, 0);
+         }
+
+         ul li a {
+             color: black;
+             font-size: 33px;
+         }
+
+         #logo {
+             font-size: 33px;
+         }
+     }
+
+     .profile-picture {
+         grid-column: 1/5;
+
+         img {
+             width: 70%;
+         }
+     }
+
+     .introduction {
+         grid-column: 5/11;
+         padding-top: 5rem;
+         display: grid;
+         place-content: center;
+
+         li:nth-child(1) {
+             font-family: 'Hind Siliguri', sans-serif;
+             color: #EAEAEA;
+             font-size: 1.9rem;
+         }
+
+         li:nth-child(2) {
+             font-family: 'Hind Siliguri', sans-serif;
+             color: #EAEAEA;
+             font-size: 1.9rem;
+         }
+
+         li:nth-child(3) {
+             font-family: 'Hind Siliguri', sans-serif;
+             color: #EAEAEA;
+             font-size: 1.9rem;
+         }
+
+         li:nth-child(4) {
+             font-family: 'Hind Siliguri', sans-serif;
+             color: #EAEAEA;
+             font-size: 1.9rem;
+         }
+
+         li:nth-child(9) {
+             font-family: 'Hind Siliguri', sans-serif;
+             color: #EAEAEA;
+             font-size: 1.9rem;
+         }
+     }
+ }
+
+ @media screen and (max-width: 1071px) {
+
+     /* 💻 Small Laptop / Large Tablet */
+     .header {
+
+         ul {
+             background-color: rgba(255, 255, 255, 0);
+         }
+
+         ul li a {
+             color: black;
+             font-size: 29px;
+         }
+
+         #logo {
+             font-size: 29px;
+         }
+     }
+
+     .profile-picture {
+         grid-column: 1/5;
+
+         img {
+             width: 70%;
+         }
+     }
+
+     .introduction {
+         grid-column: 5/11;
+         padding-top: 5rem;
+         display: grid;
+         place-content: center;
+
+         .introduction {
+             li:nth-child(1) {
+                 font-family: 'Hind Siliguri', sans-serif;
+                 color: #EAEAEA;
+                 font-size: 1.8rem;
+             }
+
+             li:nth-child(2) {
+                 font-family: 'Hind Siliguri', sans-serif;
+                 color: #EAEAEA;
+                 font-size: 1.8rem;
+             }
+
+             li:nth-child(3) {
+                 font-family: 'Hind Siliguri', sans-serif;
+                 color: #EAEAEA;
+                 font-size: 1.8rem;
+             }
+
+             li:nth-child(4) {
+                 font-family: 'Hind Siliguri', sans-serif;
+                 color: #EAEAEA;
+                 font-size: 1.8rem;
+             }
+
+             li:nth-child(9) {
+                 font-family: 'Hind Siliguri', sans-serif;
+                 color: #EAEAEA;
+                 font-size: 1.8rem;
+             }
+         }
+
+     }
+ }
+
+ @media screen and (max-width: 1024px) {
+
+     /* 💻 Small Laptop / Large Tablet */
+     .header {
+         background-color: rgb(224, 112, 20);
+
+         ul {
+             background-color: rgba(255, 255, 255, 0);
+         }
+
+         ul li a {
+             color: black;
+             font-size: 29px;
+         }
+
+         #logo {
+             font-size: 29px;
+         }
+     }
+
+     .profile-picture {
+         grid-column: 1/5;
+
+         img {
+             width: 70%;
+         }
+     }
+
+     .introduction {
+         grid-column: 5/11;
+         padding-top: 5rem;
+         display: grid;
+         place-content: center;
+         li:nth-child(1) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
         }
 
-        ul li a{
-            color: black;
-            font-size: 35px;
+        li:nth-child(2) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
         }
 
-        #logo {
-            font-size: 35px;
-            margin-left: 20px;
+        li:nth-child(3) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
         }
-    }
 
-    .profile-picture {
-        grid-column: 1/5;
-
-        img{
-            width: 70%;
+        li:nth-child(4) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
         }
-    }
 
-    .introduction {
-grid-column: 5/11;
-padding-top: 5rem;
-display: grid;
-place-content: center;
+        li:nth-child(9) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
 
-}
-}
+     }
+ }
 
-@media screen and (max-width: 1440px) { /* 🖥️ Desktop */
-            .header {
+ @media screen and (max-width: 1009px) {
+     .header {
+         background-color: rgb(224, 112, 20);
 
-                ul{
-                    background-color: rgba(255, 255, 255, 0);
-                }
+         ul {
+             background-color: rgba(255, 255, 255, 0);
+         }
 
-                ul li a{
-                    color: black;
-                    font-size: 35px;
-                }
+         ul li a {
+             color: black;
+             font-size: 25px;
+         }
 
-                #logo {
-                    font-size: 35px;
-                    margin-left: 20px;
-                }
-            }
+         #logo {
+             font-size: 25px;
+         }
+     }
 
-            .profile-picture {
-                grid-column: 1/5;
+     .profile-picture {
+         grid-column: 1/5;
 
-                img{
-                    width: 70%;
-                }
-            }
+         img {
+             width: 70%;
+         }
+     }
 
-            .introduction {
-    grid-column: 5/11;
-    padding-top: 5rem;
-    display: grid;
-    place-content: center;
+     .introduction {
+         grid-column: 5/11;
+         padding-top: 5rem;
+         display: grid;
+         place-content: center;
 
-}
-}
+         li:nth-child(1) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
 
-@media screen and (max-width: 1280px) { /* 🖥️ Standard Laptop */
-            .header {
+        li:nth-child(2) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
 
-                ul{
-                    background-color: rgba(255, 255, 255, 0);
-                }
+        li:nth-child(3) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
 
-                ul li a{
-                    color: black;
-                    font-size: 33px;
-                }
+        li:nth-child(4) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
 
-                #logo {
-                    font-size: 33px;
-                }
-            }
+        li:nth-child(9) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
 
-            .profile-picture {
-                grid-column: 1/5;
+     }
+ }
 
-                img{
-                    width: 70%;
-                }
-            }
+ @media screen and (max-width: 947px) {
+     .header {
+         background-color: rgb(224, 112, 20);
 
-            .introduction {
-    grid-column: 5/11;
-    padding-top: 5rem;
-    display: grid;
-    place-content: center;
-}
-}
+         ul {
+             background-color: rgba(255, 255, 255, 0);
+         }
 
-@media screen and (max-width: 1071px) { /* 💻 Small Laptop / Large Tablet */
-            .header {
+         li {
+             padding-inline: 25px;
+         }
 
-                ul{
-                    background-color: rgba(255, 255, 255, 0);
-                }
+         ul li a {
+             color: black;
+             font-size: 23px;
+         }
 
-                ul li a{
-                    color: black;
-                    font-size: 29px;
-                }
+         img {
+             width: 60px;
+             height: 60px;
+             border-radius: 50%;
+             object-fit: cover;
+             margin-right: 20px;
+             margin-left: 50px;
+             padding: 0;
+         }
 
-                #logo {
-                    font-size: 29px;
-                }
-            }
+         #logo {
+             font-size: 23px;
+         }
+     }
 
-            .profile-picture {
-                grid-column: 1/5;
+     .profile-picture {
+         grid-column: 1/5;
 
-                img{
-                    width: 70%;
-                }
-            }
+         img {
+             width: 70%;
+         }
+     }
 
-            .introduction {
-    grid-column: 5/11;
-    padding-top: 5rem;
-    display: grid;
-    place-content: center;
+     .introduction {
+         grid-column: 5/11;
+         padding-top: 5rem;
+         display: grid;
+         place-content: center;
 
-}
-}
+         li:nth-child(1) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
 
-@media screen and (max-width: 1024px) { /* 💻 Small Laptop / Large Tablet */
-            .header {
-                background-color: rgb(224, 112, 20);
+        li:nth-child(2) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
 
-                ul{
-                    background-color: rgba(255, 255, 255, 0);
-                }
+        li:nth-child(3) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
 
-                ul li a{
-                    color: black;
-                    font-size: 29px;
-                }
+        li:nth-child(4) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
 
-                #logo {
-                    font-size: 29px;
-                }
-            }
+        li:nth-child(9) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
 
-            .profile-picture {
-                grid-column: 1/5;
+     }
+ }
 
-                img{
-                    width: 70%;
-                }
-            }
-
-            .introduction {
-    grid-column: 5/11;
-    padding-top: 5rem;
-    display: grid;
-    place-content: center;
-
-}
-}
-
-@media screen and (max-width: 1009px) { 
-            .header {
-                background-color: rgb(224, 112, 20);
-
-                ul{
-                    background-color: rgba(255, 255, 255, 0);
-                }
-
-                ul li a{
-                    color: black;
-                    font-size: 25px;
-                }
-
-                #logo {
-                    font-size: 25px;
-                }
-            }
-
-            .profile-picture {
-                grid-column: 1/5;
-
-                img{
-                    width: 70%;
-                }
-            }
-
-            .introduction {
-    grid-column: 5/11;
-    padding-top: 5rem;
-    display: grid;
-    place-content: center;
-
-}
-}
-
-@media screen and (max-width: 947px) { 
-            .header {
-                background-color: rgb(224, 112, 20);
-
-                ul{
-                    background-color: rgba(255, 255, 255, 0);
-                }
-                li {  
-                   padding-inline: 25px;
-                }
-
-                ul li a{
-                    color: black;
-                    font-size: 23px;
-                }
-                img {
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    object-fit: cover;
-    margin-right: 20px;
-    margin-left: 50px;
-    padding: 0;
-}
-
-                #logo {
-                    font-size: 23px;
-                }
-            }
-
-            .profile-picture {
-                grid-column: 1/5;
-
-                img{
-                    width: 70%;
-                }
-            }
-
-            .introduction {
-    grid-column: 5/11;
-    padding-top: 5rem;
-    display: grid;
-    place-content: center;
-
-}
-}
-
-/* @media screen and (max-width: 1071px) {
+ /* @media screen and (max-width: 1071px) {
             .header {
 
                 ul{
@@ -285,7 +448,7 @@ place-content: center;
 
         } */
 
-/* @media screen and (max-width: 1025px) {
+ /* @media screen and (max-width: 1025px) {
             .header {
 
                 ul{
@@ -316,8 +479,8 @@ place-content: center;
     place-content: center;
 }
 } */
-      
-/* @media screen and (max-width: 1009px) {
+
+ /* @media screen and (max-width: 1009px) {
             .header {
                 background-color: rgb(46, 160, 46);
                 text-align: center;
@@ -352,7 +515,7 @@ place-content: center;
 }
         } */
 
-/* @media screen and (max-width: 1000px) {
+ /* @media screen and (max-width: 1000px) {
             .header {
                 background-color: rgb(231, 210, 193);
                 text-align: center;
@@ -387,7 +550,7 @@ place-content: center;
 }
         } */
 
-/* @media screen and (max-width: 900px) {
+ /* @media screen and (max-width: 900px) {
             .header {
 
                 ul{
@@ -419,7 +582,7 @@ place-content: center;
             }
         } */
 
-/* @media screen and (max-width: 800px) {
+ /* @media screen and (max-width: 800px) {
             .header {
                 ul {
                     display: none;
@@ -450,88 +613,153 @@ place-content: center;
             }
         } */
 
-@media screen and (max-width: 768px) { /* 📲 Tablet (portrait & small landscape) */
-            .header {
-                background-color: rgb(230, 174, 129);
+ @media screen and (max-width: 768px) {
 
-                ul {
-                    background-color: rgba(255, 255, 255, 0);
-                    display: none;
-                    text-align: center;
-                }
+     /* 📲 Tablet (portrait & small landscape) */
+     .header {
+         background-color: rgb(230, 174, 129);
 
-                #menu {
-                    display: block;
-                    float: right;
-                }
+         ul {
+             background-color: rgba(255, 255, 255, 0);
+             display: none;
+             text-align: center;
+         }
 
-                img {
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    object-fit: cover;
-    margin-right: 20px;
-    margin-left: 45px;
-    padding: 0;
-}
+         #menu {
+             display: block;
+             float: right;
+             padding-left: 250px;
+         }
 
-                #logo {
-                    margin-top: -13px;
-                    font-size: 30px;
-                    margin-left: 15px;
-                }
-            }
+         img {
+             border-radius: 50%;
+             object-fit: cover;
+             margin-left: 10px;
+         }
 
-            .profile-picture {
-                grid-column: 1/11;
+         #logo {
+             font-size: 30px;
+             margin-left: 10px;
+         }
+     }
 
-                img {
-                    width: 24%;
-                }
-            }
+     .profile-picture {
+         grid-column: 1/11;
 
-            .introduction {
-                grid-column: 1/11;
-                text-align: center;
-        }
-    }
+         img {
+             width: 30%;
+         }
+     }
 
-        @media screen and (max-width: 480px) { /* 📱 Mobile (portrait) */
-            .header {
-                background-color: rgb(156, 221, 218);
-                text-align: center;
-                
-                ul {
-                    background-color: rgba(255, 255, 255, 0);
-                    display: none;
-                }
-
-                #logo {
-                    font-size: 30px;
-                    margin-left: 20px;
-                }
-
-                #menu {
-                    float: right;
-                    padding-left: 50px;
-                }
-            }
-
-            .profile-picture {
-                grid-column: 1/11;
-
-                img {
-                    width: 19%;
-                }
-            }
-
-            .introduction {
-                grid-column: 1/11;
-                text-align: center;
-            }
+     .introduction {
+         grid-column: 1/11;
+         text-align: center;
+         li:nth-child(1) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.6rem;
         }
 
-        /* @media screen and (max-width: 500px) {
+        li:nth-child(2) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.6rem;
+        }
+
+        li:nth-child(3) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.6rem;
+        }
+
+        li:nth-child(4) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.6rem;
+        }
+
+        li:nth-child(9) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.6rem;
+        }
+     }
+ }
+
+ @media screen and (max-width: 480px) {
+
+     /* 📱 Mobile (portrait) */
+     .header {
+         background-color: rgb(156, 221, 218);
+         text-align: center;
+
+         ul {
+             background-color: rgba(255, 255, 255, 0);
+             display: none;
+         }
+
+         #logo {
+             font-size: 21px;
+             margin-left: 5px;
+         }
+
+         img {
+             border-radius: 50%;
+             object-fit: cover;
+             margin-left: 10px;
+         }
+
+         #menu {
+             float: right;
+             padding-left: 50px;
+         }
+     }
+
+     .profile-picture {
+         grid-column: 1/11;
+
+         img {
+             width: 45%;
+         }
+     }
+
+     .introduction {
+         grid-column: 1/11;
+         text-align: center;
+
+         li:nth-child(1) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.5rem;
+        }
+
+        li:nth-child(2) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.5rem;
+        }
+
+        li:nth-child(3) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.5rem;
+        }
+
+        li:nth-child(4) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.5rem;
+        }
+
+        li:nth-child(9) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.5rem;
+        }
+     }
+ }
+
+ /* @media screen and (max-width: 500px) {
             .header {
                 ul {
                     display: none;
@@ -556,9 +784,9 @@ place-content: center;
                 padding-top: 2rem;
             }
             } */
-        
 
-        /* @media screen and (max-width: 400px) {
+
+ /* @media screen and (max-width: 400px) {
             .header {
                 ul {
                     display: none;
@@ -584,7 +812,7 @@ place-content: center;
             }
         }  */
 
-        /* @media screen and (max-width: 400px) {
+ /* @media screen and (max-width: 400px) {
 
             .header {
                 background-color: rgb(225, 195, 0);

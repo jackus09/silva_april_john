@@ -1,0 +1,375 @@
+.introduction {
+    grid-column: 5/11;
+    display: grid;
+    place-content: center;
+
+    ul {
+        display: flex;
+        list-style: none;
+        flex-direction: column;
+    }
+
+    li:nth-child(1) {
+        font-family: 'Hind Siliguri', sans-serif;
+        color: #EAEAEA;
+        font-size: 2rem;
+    }
+
+    li:nth-child(2) {
+        font-family: 'Hind Siliguri', sans-serif;
+        color: #EAEAEA;
+        font-size: 2rem;
+    }
+
+    li:nth-child(3) {
+        font-family: 'Hind Siliguri', sans-serif;
+        color: #EAEAEA;
+        font-size: 2rem;
+    }
+
+    li:nth-child(4) {
+        font-family: 'Hind Siliguri', sans-serif;
+        color: #EAEAEA;
+        font-size: 2rem;
+    }
+
+    li:nth-child(8) {
+        font-family: 'Hind Siliguri', sans-serif;
+        color: #EAEAEA;
+        font-size: 2rem;
+    }
+}
+
+@media screen and (max-width: 1280px) {
+
+    /* 🖥️ Standard Laptop */
+    .header {
+
+        ul {
+            background-color: rgba(255, 255, 255, 0);
+        }
+
+        ul li a {
+            color: black;
+            font-size: 33px;
+        }
+
+        #logo {
+            font-size: 33px;
+        }
+    }
+
+    .profile-picture {
+        grid-column: 1/5;
+
+        img {
+            width: 70%;
+        }
+    }
+
+    .introduction {
+        li:nth-child(1) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.9rem;
+        }
+
+        li:nth-child(2) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.9rem;
+        }
+
+        li:nth-child(3) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.9rem;
+        }
+
+        li:nth-child(4) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.9rem;
+        }
+
+        li:nth-child(8) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.9rem;
+        }
+    }
+}
+
+@media screen and (max-width: 1071px) {
+
+    /* 💻 Small Laptop / Large Tablet */
+    .header {
+
+        ul {
+            background-color: rgba(255, 255, 255, 0);
+        }
+
+        ul li a {
+            color: black;
+            font-size: 29px;
+        }
+
+        #logo {
+            font-size: 29px;
+        }
+    }
+
+    .profile-picture {
+        grid-column: 1/5;
+
+        img {
+            width: 70%;
+        }
+    }
+
+    .introduction {
+        li:nth-child(1) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.8rem;
+        }
+
+        li:nth-child(2) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.8rem;
+        }
+
+        li:nth-child(3) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.8rem;
+        }
+
+        li:nth-child(4) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.8rem;
+        }
+
+        li:nth-child(8) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.8rem;
+        }
+    }
+
+}
+
+@media screen and (max-width: 1024px) {
+
+    /* 💻 Small Laptop / Large Tablet */
+    .header {
+        background-color: rgb(224, 112, 20);
+
+        ul {
+            background-color: rgba(255, 255, 255, 0);
+        }
+
+        ul li a {
+            color: black;
+            font-size: 29px;
+        }
+
+        #logo {
+            font-size: 29px;
+        }
+    }
+
+    .profile-picture {
+        grid-column: 1/5;
+
+        img {
+            width: 70%;
+        }
+    }
+
+    .introduction {
+        li:nth-child(1) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
+
+        li:nth-child(2) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
+
+        li:nth-child(3) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
+
+        li:nth-child(4) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
+
+        li:nth-child(8) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.7rem;
+        }
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    /* 📲 Tablet (portrait & small landscape) */
+    .header {
+        background-color: rgb(230, 174, 129);
+
+        ul {
+            background-color: rgba(255, 255, 255, 0);
+            display: none;
+            text-align: center;
+        }
+
+        #menu {
+            display: block;
+            float: right;
+            padding-left: 250px;
+        }
+
+        img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 20px;
+            margin-left: 30px;
+            padding: 0;
+        }
+
+        #logo {
+            margin-top: -13px;
+            font-size: 30px;
+            margin-left: 15px;
+        }
+    }
+
+    .profile-picture {
+        grid-column: 1/11;
+
+        img {
+            width: 30%;
+        }
+    }
+
+    .introduction {
+        grid-column: 1/11;
+        text-align: center;
+
+        li:nth-child(1) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.6rem;
+        }
+
+        li:nth-child(2) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.6rem;
+        }
+
+        li:nth-child(3) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.6rem;
+        }
+
+        li:nth-child(4) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.6rem;
+        }
+
+        li:nth-child(8) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.6rem;
+        }
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    /* 📱 Mobile (portrait) */
+    .header {
+        background-color: rgb(156, 221, 218);
+        text-align: center;
+
+        ul {
+            background-color: rgba(255, 255, 255, 0);
+            display: none;
+        }
+
+        #logo {
+            font-size: 25px;
+            margin-left: 20px;
+        }
+
+        img {
+            border-radius: 50%;
+            object-fit: cover;
+            margin-left: 10px;
+        }
+
+        #menu {
+            float: right;
+            padding-left: 50px;
+        }
+    }
+
+    .profile-picture {
+        grid-column: 1/11;
+
+        img {
+            width: 45%;
+        }
+    }
+
+    .introduction {
+        grid-column: 1/11;
+        text-align: center;
+
+        li:nth-child(1) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.5rem;
+        }
+
+        li:nth-child(2) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.5rem;
+        }
+
+        li:nth-child(3) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.5rem;
+        }
+
+        li:nth-child(4) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.5rem;
+        }
+
+        li:nth-child(8) {
+            font-family: 'Hind Siliguri', sans-serif;
+            color: #EAEAEA;
+            font-size: 1.5rem;
+        }
+    }
+}
